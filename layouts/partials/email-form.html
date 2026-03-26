@@ -1,0 +1,13 @@
+<!-- Replace action URL with your ConvertKit/Buttondown/etc. form endpoint -->
+{{ with .Site.Params.emailSignupAction }}
+<form action="{{ . }}" method="post" class="email-form">
+  <input type="email" name="email" placeholder="you@example.com" required>
+  <button type="submit">Subscribe</button>
+</form>
+{{ else }}
+<form class="email-form" onsubmit="return false;">
+  <input type="email" placeholder="you@example.com" required>
+  <button type="submit">Subscribe</button>
+</form>
+<p class="form-note">Email signup coming soon — check back or follow on YouTube.</p>
+{{ end }}

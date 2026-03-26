@@ -1,0 +1,21 @@
+{{ define "main" }}
+<article>
+  <div class="post-header">
+    <div class="meta">
+      {{ .Date.Format "January 2, 2006" }}
+      · {{ .ReadingTime }} min read
+      {{ with .Params.tracks }}· {{ range $i, $t := . }}{{ if $i }}, {{ end }}{{ $t }}{{ end }}{{ end }}
+    </div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.description }}<p style="color:var(--text-light);font-size:1.15rem;margin-top:0.75rem;">{{ . }}</p>{{ end }}
+  </div>
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+  <div class="post-content" style="border-top:1px solid var(--border);padding-top:2rem;margin-top:2rem;">
+    <h2>Keep building</h2>
+    <p>Enjoyed this? Subscribe on <a href="{{ .Site.Params.youtube }}" target="_blank">YouTube</a> for weekly hardware security projects, or follow on <a href="{{ .Site.Params.linkedin }}" target="_blank">LinkedIn</a> for shorter breakdowns.</p>
+    {{ partial "email-form.html" . }}
+  </div>
+</article>
+{{ end }}

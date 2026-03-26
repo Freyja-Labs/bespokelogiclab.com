@@ -1,0 +1,57 @@
+{{ define "main" }}
+<div class="page-header">
+  <div class="container">
+    <h1>Free Resources</h1>
+    <p>Cheat sheets, reference cards, and starter files — no signup required for most.</p>
+  </div>
+</div>
+<section class="section">
+  <div class="container">
+    <div class="resource-grid">
+
+      <div class="resource-card">
+        <span class="badge badge-free">Free</span>
+        <h3>FPGA Side-Channel Attack Cheat Sheet</h3>
+        <p>One-page reference covering CPA, DPA, and SPA attack types — what they target, what equipment you need, and how to defend against each.</p>
+        <a href="#" class="btn btn-primary">Download PDF</a>
+      </div>
+
+      <div class="resource-card">
+        <span class="badge badge-free">Free</span>
+        <h3>Open-Source FPGA Toolchain Setup Guide</h3>
+        <p>Step-by-step install guide for Yosys, nextpnr-ice40, Icarus Verilog, and iceprog on Linux, macOS, and Windows (WSL).</p>
+        <a href="#" class="btn btn-primary">Download PDF</a>
+      </div>
+
+      <div class="resource-card">
+        <span class="badge badge-free">Free</span>
+        <h3>Verilog Quick Reference Card</h3>
+        <p>Essential Verilog syntax, common patterns, and testbench templates on a printable reference card.</p>
+        <a href="#" class="btn btn-primary">Download PDF</a>
+      </div>
+
+      <div class="resource-card">
+        <span class="badge badge-free">Free — Email</span>
+        <h3>AES S-Box Starter Code</h3>
+        <p>Complete Verilog source for vulnerable and protected AES S-box implementations, plus testbench and Makefile. The code from Video #1.</p>
+        <a href="#" class="btn btn-primary">Get the code</a>
+      </div>
+
+      <div class="resource-card">
+        <span class="badge badge-soon">Coming Soon</span>
+        <h3>ChipWhisperer Husky Quick-Start</h3>
+        <p>From unboxing to first power trace capture in under 30 minutes. Covers Jupyter setup, probe connection, and your first CPA attack.</p>
+        <span class="btn" style="opacity:0.5;cursor:default;">Coming soon</span>
+      </div>
+
+      <div class="resource-card">
+        <span class="badge badge-soon">Coming Soon</span>
+        <h3>Educator Lab Kit Guide</h3>
+        <p>How to set up a hardware security lab station for under $700. Equipment list, layout, and a 4-week curriculum framework.</p>
+        <span class="btn" style="opacity:0.5;cursor:default;">Coming soon</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+{{ end }}

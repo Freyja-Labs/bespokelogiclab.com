@@ -1,0 +1,46 @@
+{{ define "main" }}
+<div class="page-header">
+  <div class="container">
+    <h1>Products</h1>
+    <p>Guided project series, kits, and tools for builders.</p>
+  </div>
+</div>
+<section class="section">
+  <div class="container">
+    <div class="resource-grid">
+
+      <div class="resource-card">
+        <span class="badge badge-soon">Coming Soon</span>
+        <h3>Attack &amp; Defend: FPGA Side-Channel Series</h3>
+        <p>A guided project series that walks you through building, attacking, and hardening an AES implementation on real hardware. Includes all Verilog source, ChipWhisperer notebooks, and step-by-step video walkthroughs.</p>
+        <span class="btn" style="opacity:0.5;cursor:default;">Coming soon</span>
+      </div>
+
+      <div class="resource-card">
+        <span class="badge badge-soon">Coming Soon</span>
+        <h3>BLL Starter Kit</h3>
+        <p>Everything you need to follow along: iCEstick FPGA, ChipWhisperer Nano, shunt resistor, probe cables, and a printed quick-start guide. Plug in and start capturing.</p>
+        <span class="btn" style="opacity:0.5;cursor:default;">Notify me</span>
+      </div>
+
+      <div class="resource-card">
+        <span class="badge badge-soon">Coming Soon</span>
+        <h3>Educator Curriculum Pack</h3>
+        <p>Ready-to-use lab modules for teaching hardware security at the undergraduate level. Includes slides, lab handouts, grading rubrics, and all source code.</p>
+        <span class="btn" style="opacity:0.5;cursor:default;">Notify me</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" style="text-align:center;">
+  <div class="container">
+    <h2 style="color:var(--navy);margin-bottom:0.75rem;">Want early access?</h2>
+    <p style="color:var(--text-light);max-width:500px;margin:0 auto 1.5rem;">Join the email list to get notified when products launch — plus early-bird pricing.</p>
+    <div style="display:flex;justify-content:center;">
+      {{ partial "email-form.html" . }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,32 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-icon">&#9670;</span>
+        <span class="logo-text">Bespoke Logic Lab</span>
+        <p class="footer-tagline">{{ .Site.Params.tagline }}</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="{{ "/blog/" | relURL }}">Blog</a>
+        <a href="{{ "/resources/" | relURL }}">Free Resources</a>
+        <a href="{{ "/products/" | relURL }}">Products</a>
+        <a href="{{ "/about/" | relURL }}">About</a>
+      </div>
+      <div class="footer-links">
+        <h4>Connect</h4>
+        {{ with .Site.Params.youtube }}<a href="{{ . }}" target="_blank" rel="noopener">YouTube</a>{{ end }}
+        {{ with .Site.Params.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener">LinkedIn</a>{{ end }}
+        {{ with .Site.Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">GitHub</a>{{ end }}
+      </div>
+      <div class="footer-signup">
+        <h4>Stay in the loop</h4>
+        <p>Get project breakdowns, security teardowns, and free resources — no spam.</p>
+        {{ partial "email-form.html" . }}
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {{ now.Year }} Bespoke Logic Lab — a division of FREYJA LABORATORY LLC</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,99 @@
+{{ define "main" }}
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <h1>Hardware security you can<br><span class="accent">build with your hands</span></h1>
+    <p class="subtitle">Side-channel attacks, FPGA projects, and security teardowns — crafted for makers, students, and engineers who want to understand how things really work.</p>
+    <div class="cta-row">
+      <a href="{{ .Site.Params.youtube }}" class="btn btn-primary" target="_blank">Watch on YouTube</a>
+      <a href="/resources/" class="btn btn-secondary">Free Resources</a>
+    </div>
+  </div>
+</section>
+
+<!-- Audience Tracks -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Pick your track</h2>
+      <p>Whether you're just curious or building production hardware, there's a path for you.</p>
+    </div>
+    <div class="track-grid">
+      <div class="track-card track-explore">
+        <span class="track-label">Explore</span>
+        <h3>Curious minds</h3>
+        <p>High school students and hobbyists — see how real attacks work, build your first FPGA project, and discover what hardware security even means.</p>
+        <a href="/tracks/explore/" class="btn btn-primary" style="margin-top:auto;">Start exploring</a>
+      </div>
+      <div class="track-card track-build">
+        <span class="track-label">Build</span>
+        <h3>Makers &amp; engineers</h3>
+        <p>CS/CE/EE students and junior engineers — hands-on projects with real hardware, open-source tools, and code you can fork.</p>
+        <a href="/tracks/build/" class="btn btn-primary" style="margin-top:auto;">Start building</a>
+      </div>
+      <div class="track-card track-teach">
+        <span class="track-label">Teach</span>
+        <h3>Educators &amp; faculty</h3>
+        <p>Professors and K-12 teachers — curriculum frameworks, lab guides, and project ideas you can drop into your courses.</p>
+        <a href="/tracks/teach/" class="btn btn-primary" style="margin-top:auto;">Start teaching</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Latest from YouTube -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>Latest video</h2>
+      <p>New hardware security projects every week.</p>
+    </div>
+    <div class="featured-video">
+      <div class="video-embed">
+        <!-- Replace VIDEO_ID with your latest YouTube video ID -->
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Latest BLL Video" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="video-info">
+        <h3>Coming soon: I'm Stealing a Key from This FPGA</h3>
+        <p>Watch a live side-channel power analysis attack extract an AES key from an iCEstick — then learn how to defend against it with boolean masking.</p>
+        <a href="{{ .Site.Params.youtube }}" class="btn btn-primary" target="_blank">Subscribe on YouTube</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Recent Posts -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>From the blog</h2>
+      <p>Project write-ups, tool deep-dives, and security teardowns.</p>
+    </div>
+    <div class="blog-grid">
+      {{ range first 3 (where .Site.RegularPages "Section" "blog") }}
+      <a href="{{ .RelPermalink }}" class="blog-card" style="text-decoration:none;color:inherit;">
+        {{ with .Params.thumbnail }}<img src="{{ . }}" alt="{{ $.Title }}">{{ end }}
+        <div class="card-body">
+          <div class="meta">{{ .Date.Format "Jan 2, 2006" }} · {{ .ReadingTime }} min read</div>
+          <h3>{{ .Title }}</h3>
+          <p>{{ .Summary }}</p>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- Email CTA -->
+<section class="section section-alt" style="text-align:center;">
+  <div class="container">
+    <h2 style="color:var(--navy);margin-bottom:0.75rem;">Get the next project in your inbox</h2>
+    <p style="color:var(--text-light);max-width:500px;margin:0 auto 1.5rem;">One email per week — a new hardware security project, free resources, and no spam.</p>
+    <div style="display:flex;justify-content:center;">
+      {{ partial "email-form.html" . }}
+    </div>
+  </div>
+</section>
+
+{{ end }}

@@ -1,0 +1,24 @@
+{{ define "main" }}
+<div class="page-header">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  </div>
+</div>
+<section class="section">
+  <div class="container">
+    <div class="blog-grid">
+      {{ range .Pages }}
+      <a href="{{ .RelPermalink }}" class="blog-card" style="text-decoration:none;color:inherit;">
+        {{ with .Params.thumbnail }}<img src="{{ . }}" alt="{{ $.Title }}">{{ end }}
+        <div class="card-body">
+          <div class="meta">{{ .Date.Format "Jan 2, 2006" }} · {{ .ReadingTime }} min read</div>
+          <h3>{{ .Title }}</h3>
+          <p>{{ .Summary }}</p>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

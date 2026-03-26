@@ -1,0 +1,74 @@
+baseURL = "https://bespokelogiclab.com/"
+languageCode = "en-us"
+title = "Bespoke Logic Lab"
+theme = ""
+
+# SEO & Social
+[params]
+  description = "Hardware security, FPGA projects, and side-channel analysis — crafted for makers, students, and engineers."
+  author = "Mike Borowczak"
+  tagline = "How would you attack this?"
+  email = "hello@bespokelogiclab.com"
+
+  # Social links
+  youtube = "https://www.youtube.com/@bespokelogiclab"
+  linkedin = "https://www.linkedin.com/company/110460075"
+  github = "https://github.com/Freyja-Labs"
+
+  # Brand colors (referenced in CSS)
+  # Navy: #1B2A4A
+  # Warm cream: #F5F0E8
+  # Copper/Gold: #B87333
+  # Dark text: #2C2C2C
+  # Muted sage: #7A8B6F
+
+  # Email signup
+  # Replace with your actual form endpoint (ConvertKit, Buttondown, etc.)
+  emailSignupAction = ""
+  emailSignupProvider = "convertkit"
+
+# Navigation menu
+[[menus.main]]
+  name = "About"
+  url = "/about/"
+  weight = 1
+
+[[menus.main]]
+  name = "Blog"
+  url = "/blog/"
+  weight = 2
+
+[[menus.main]]
+  name = "Resources"
+  url = "/resources/"
+  weight = 3
+
+[[menus.main]]
+  name = "Products"
+  url = "/products/"
+  weight = 4
+
+# Blog section
+[taxonomies]
+  tag = "tags"
+  track = "tracks"
+
+# Tracks: explore (HS/hobbyist), build (maker/engineer), teach (educator)
+
+# Markup settings
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  style = "monokai"
+  lineNos = true
+
+# Output formats for RSS
+[outputFormats.RSS]
+  mediatype = "application/rss+xml"
+  baseName = "feed"
+
+# Sitemap for SEO
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
