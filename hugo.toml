@@ -1,8 +1,6 @@
 baseURL = "https://bespokelogiclab.com/"
 languageCode = "en-us"
 title = "Bespoke Logic Lab"
-theme = ""
-
 # SEO & Social
 [params]
   description = "Hardware security, FPGA projects, and side-channel analysis — crafted for makers, students, and engineers."
